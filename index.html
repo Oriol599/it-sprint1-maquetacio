@@ -1,12 +1,110 @@
-<!doctype html>
-<html lang="es">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Tittle name</title>
-    <link rel="stylesheet" href="./src/css/style.css">
-  </head>
-  <body>
-    <!-- Aquí va tu esqueleto HTML -->
-  </body>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>The Watch Gallery</title>
+	<link rel="stylesheet" href="./src/css/style.css">
+</head>
+
+<body>
+
+	<a href="#main-content" class="skip-link" aria-label="Skip to main content">Skip to main content</a>
+
+	<main id="main-content">
+		<section class="banner">
+			<h1>Watches at an Exhibition</h1>
+
+			<nav aria-label="Brands">
+				<ul>
+					<li>Mido</li>
+					<li>Omega</li>
+					<li>Rolex</li>
+					<li>Tudor</li>
+					<li>Seiko</li>
+				</ul>
+			</nav>
+
+			<button class="btn">Request information</button>
+		</section>
+
+		<section class="grid-container" aria-label="Gallery of our models">
+
+			<article class="card">
+				<img src="./src/assets/img/mido.jpeg" alt="Mido stainless steel watch with leather strap" class="card-img">
+				<div class="card-content">
+					<h3>Brand: Mido</h3>
+					<p>Main features: Automatic movement, high precision calibre.</p>
+				</div>
+			</article>
+			<article class="card">
+				<img src="./src/assets/img/omega.jpeg" alt="Omega luxury chronograph watch" class="card-img">
+				<div class="card-content">
+					<h3>Brand: Omega</h3>
+					<p>Main features: Automatic movement, water resistant.</p>
+				</div>
+			</article>
+			<article class="card">
+				<img src="./src/assets/img/relex-date.jpeg" alt="Rolex date stainless steel watch" class="card-img">
+				<div class="card-content">
+					<h3>Brand: Rolex</h3>
+					<p>Main features: Date display, Oyster case.</p>
+				</div>
+			</article>
+			<article class="card">
+				<img src="./src/assets/img/rolex-no-date.jpeg" alt="Rolex no-date classic submariner watch" class="card-img">
+				<div class="card-content">
+					<h3>Brand: Rolex</h3>
+					<p>Main features: No date, classic design.</p>
+				</div>
+			</article>
+			<article class="card">
+				<img src="./src/assets/img/seiko.jpeg" alt="Seiko automatic diver style watch" class="card-img">
+				<div class="card-content">
+					<h3>Brand: Seiko</h3>
+					<p>Main features: Japanese automatic movement.</p>
+				</div>
+			</article>
+			<article class="card">
+				<img src="./src/assets/img/tudor.jpeg" alt="Tudor heritage black bay watch" class="card-img">
+				<div class="card-content">
+					<h3>Brand: Tudor</h3>
+					<p>Main features: Swiss made, heritage design.</p>
+				</div>
+			</article>
+
+		</section>
+	</main>
+
+	<footer class="footer">
+		<div class="footer-content">
+			<p>
+				&copy; 2026 Watch Gallery
+			</p>
+
+			<div class="media" aria-label="Social media links">
+
+				<a aria-label="Link to our Facebook page" href="https://facebook.com" target="_blank" rel="noopener noreferrer">
+					<span aria-hidden="true" class="icon-facebook"></span> Facebook
+				</a>
+
+				<a aria-label="Link to our WhatsApp contact" href="https://wa.me" class="btn-whatsapp" target="_blank" rel="noopener noreferrer">
+					<span aria-hidden="true" class="icon-whatsapp"></span> WhatsApp
+				</a>
+
+				<a aria-label="Link to our LinkedIn profile" href="https://linkedin.com" class="btn-linkedin" target="_blank" rel="noopener noreferrer">
+					<span aria-hidden="true" class="icon-linkedin"></span> LinkedIn
+				</a>
+
+				<a aria-label="Download our catalog in PDF format" href="#">Catalogue (pdf)</a>
+				<a aria-label="Download our terms and conditions of sale" href="#">Sales conditions</a>
+			</div>
+
+		</div>
+	</footer>
+
+	<script type="module" src="./app.js"></script>
+</body>
+
 </html>

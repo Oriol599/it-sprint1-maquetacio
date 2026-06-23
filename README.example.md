@@ -1,19 +1,20 @@
+# Summary: HTML Semantics & CSS Class Layout
+
 # Your Project Name
 
-> Replace this title with your project name
+> Adaptive and accessible layout
 
 ## Description
 
-Brief description of your web layout project. Explain what it does, what it's for, and what problem it solves.
-
-**Example:** This project is a landing page for a fictional coffee shop. It includes menu sections, gallery, and contact form.
+This project is a blog that simulates the online sale of prestigious watches. It includes menu sections, a product gallery, and commercial links.
 
 ## Preview
 
-<!-- Add a screenshot or GIF of your project here -->
-![Project preview](path/to/your/screenshot.png)
+![Project preview](src\assets\img\screenshot.jpeg)
 
-## Project Structure
+
+
+## HTML Structure — Sitemap
 
 ```
 /
@@ -24,45 +25,49 @@ Brief description of your web layout project. Explain what it does, what it's fo
 │   └── assets/
 │       ├── img/        # Project images
 │       └── icons/      # Icons
-├── recommendations/    # Best practices documentation
 ├── .gitignore
 └── README.md
 ```
-This project has a particular git branching strategy, so eachiteration should be developed on a separate  feature-branch. Each branch should maintain a separated README.md file with specific instructions related to the tecnologies used in that iteration. The sugestion for the branch structure in this project is:
+### HTML5 Semantic Elements Used
+
+| Element | Purpose |
+|---------|---------|
+| `<main>` | Primary content — unique per page |
+| `<section>` | Thematic grouping (banner, gallery) |
+| `<article>` | Self-contained content (each watch) |
+| `<nav>` | Navigation block (brands) |
+| `<footer>` | Footer metadata + links |
+| `<h1>`, `<h3>` | Heading hierarchy (H1 → H3, no gaps) |
+
+### Accessibility Features
+
+| Feature | Location | WCAG Criterion |
+|---------|----------|----------------|
+| Skip link | `<a.skip-link>` → `#main-content` | 2.4.1 (Bypass Blocks) |
+| `aria-label` | `<nav>`, `<section.grid-container>`, `<div.media>`, all `<a>` | 4.1.2 (Name, Role, Value) |
+| `alt` text | All `<img>` elements (descriptive) | 1.1.1 (Non-text Content) |
+| `:focus-visible` | All interactive elements (CSS) | 2.4.7 (Focus Visible) |
+| `rel="noopener noreferrer"` | All external links | Security best practice |
+
+---
+
+## CSS Class Layout — Property Order
+
+Each CSS rule follows a consistent ordering convention:
 
 ```
-/
-└── main
-    └── develop
-        ├── vainilla-iteration 
-            ├── feature/navbar
-            ├── feature/footer
-            ├── feature/form
-            ├── feature/desktop-styling
-            └── feature/...
-        ├── sass-iteration
-            └── feature/...
-        └── tailwind-iteration               // Remember to use npm o pnpm to develop easy and faster in this iteration. Also remember add to the .gitignore the node-modules folder
-            └── feature/...
-
+1. POSITIONING          → position, top, left, z-index
+2. DISPLAY / LAYOUT     → display, flex-direction, grid, gap, justify-content, align-items
+3. BOX MODEL            → width, height, margin, padding, overflow
+4. TYPOGRAPHY           → font-family, font-size, font-weight, text-align, color
+5. VISUAL               → background, border, border-radius, box-shadow, outline
+6. MISC                 → cursor, transition, transform, object-fit
 ```
-## BECAREFUL!
-From this section of the readme you shuld to write in base on the tecnology context selected.
-
-## Technologies Used
-
-- **HTML5** - Semantic structure
-- **CSS3** - Styles and responsive design
-- **Tailwind** - Styling library (just add this )
-- **GitHub Pages** (optional) - Deployment
-
-## Installation and Execution
-
 ### Prerequisites
 
 - A modern web browser (Chrome, Firefox, Edge, Safari)
 - A code editor (recommended: VS Code)
-- Git installed (optional but recommended)
+- Git installed 
 
 ### Steps to run the project
 
@@ -80,28 +85,20 @@ cd your-repository
    - Option 1: Double-click on `index.html`
    - Option 2: Use Live Server in VS Code (recommended)
 
-### Using Live Server in VS Code (recommended)
+### Testing
 
-1. Install the [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) extension
-2. Right-click on `index.html`
-3. Select "Open with Live Server"
+- Result testing desktop  
+- Result testing mobile  
 
-## Usage
+### Troubleshooting
 
-Customize the project by editing:
-- `index.html` - Modify content and structure
-- `src/css/style.css` - Change styles and colors
-- `src/assets/` - Add your own images and icons
+### Contributors
 
-## Contributors
-
-- **Your Name** - [Your GitHub](https://github.com/your-username)
-- _Add other contributors here if any_
+- **Oriol Argemí Cañadas** - [Link to my GitHub](https://github.com/Oriol599)
 
 ## License
 
-This project is under the MIT License - see the [LICENSE](LICENSE) file for more details.
-
+- Pending approval
 ---
 
 If you liked this project, give it a star on GitHub
